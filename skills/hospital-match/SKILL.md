@@ -56,6 +56,10 @@ python ~/.claude/scripts/hospital_matcher.py --file1 A.xlsx --file2 B.xlsx --col
 python ~/.claude/scripts/hospital_matcher.py --demo
 ```
 
+## 来源
+
+https://github.com/lidengbinNC/pharma-pm-skills
+
 ## 依赖
 
 - Python 3.10+

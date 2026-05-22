@@ -55,6 +55,10 @@ D:/obsidian-data/projects/ppt-gen/04-scripts/
   ppt_gen_templates.py  # 主题 + 模板（被 render 引用）
 ```
 
+## 来源
+
+https://github.com/lidengbinNC/pharma-pm-skills
+
 ## 6 步工作流
 
 ### 1. 输入确认 + 会话初始化

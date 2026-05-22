@@ -91,6 +91,10 @@ ws.add_data_validation(dv)
 
 WPS 打开文件时会锁定文件，保存前需提示用户关闭文件。遇到 `PermissionError` 时应提醒用户关闭 WPS 后重试。
 
+## 来源
+
+https://github.com/lidengbinNC/pharma-pm-skills
+
 ## 工作流程
 
 1. **探索阶段**：读取文件列表，检查每个文件的结构（sheet数、行数、列名）

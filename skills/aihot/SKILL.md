@@ -9,6 +9,10 @@ description: AI HOT (aihot.virxact.com) 中文 AI 资讯查询 Skill。当用户
 
 线上：https://aihot.virxact.com（公开匿名可访，无需 token）
 
+## 来源
+
+https://github.com/lidengbinNC/pharma-pm-skills
+
 ## 先决条件：必须带 User-Agent（仅 API 端点）
 
 `/api/public/*` 走 nginx UA 黑名单挡商业爬虫，默认 `curl/X.Y` UA 会被 403 Forbidden。**调 API 时所有 curl 都必须带浏览器 UA**：
